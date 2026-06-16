@@ -549,7 +549,6 @@ ul { list-style: none; }
     gap: 2rem;
     text-align: center;
 }
-.stat-item {}
 .stat-icon {
     width: 70px; height: 70px;
     border: 2px solid var(--main-color);
@@ -705,7 +704,6 @@ ul { list-style: none; }
     grid-template-columns: repeat(3, 1fr);
     gap: 2rem;
 }
-.blog-card {}
 .blog-card img {
     width: 100%;
     height: 200px;
