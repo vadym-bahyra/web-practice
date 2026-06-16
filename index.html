@@ -4,29 +4,561 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Starter Template</title>
+    <title>Pizza Delicious</title>
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/png" href="assets/images/icons/favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
 <body>
-    <header>
-        <h1>Мій вебпроєкт</h1>
+
+    <!-- HEADER / NAVBAR -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/icons/pizza-branches.png" alt="Pizza Delicious Logo" class="logo-icon">
+                <span class="logo-text">Pizza<br><small>DELICIOUS</small></span>
+            </a>
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="menu.html" class="nav-link">Menu</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
     </header>
-    <main>
-        <section>
-            <h2>Головна секція</h2>
-            <p>
-                Це перша сторінка навчального вебпроєкту.
-            </p>
-        </section>
-    </main>
-    <footer>
-        <p>
-            © 2026 Навчальна практика
-        </p>
+
+    <!-- HERO SLIDER -->
+    <section class="hero">
+        <div class="slider">
+            <!-- Slide 1 -->
+            <div class="slide active" style="background-image: url('assets/images/bg-1.jpg');">
+                <div class="slide-content">
+                    <div class="slide-pizza">
+                        <img src="assets/images/pizza.png" alt="Pizza">
+                    </div>
+                    <div class="slide-text">
+                        <p class="slide-cursive">Crunchy</p>
+                        <h1 class="slide-title">ITALIAN PIZZA</h1>
+                        <p class="slide-desc">A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+                        <div class="slide-btns">
+                            <a href="menu.html" class="btn btn-primary">Order Now</a>
+                            <a href="menu.html" class="btn btn-outline">View Menu</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="slide" style="background-image: url('assets/images/bg-2.jpg');">
+                <div class="slide-content">
+                    <div class="slide-pizza">
+                        <img src="assets/images/pizza.png" alt="Pizza">
+                    </div>
+                    <div class="slide-text">
+                        <p class="slide-cursive">Fresh</p>
+                        <h1 class="slide-title">ORIGINAL RECIPE</h1>
+                        <p class="slide-desc">A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+                        <div class="slide-btns">
+                            <a href="menu.html" class="btn btn-primary">Order Now</a>
+                            <a href="menu.html" class="btn btn-outline">View Menu</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="slide" style="background-image: url('assets/images/bg-2.jpg');">
+                <div class="slide-content">
+                    <div class="slide-pizza">
+                        <img src="assets/images/pizza.png" alt="Pizza">
+                    </div>
+                    <div class="slide-text">
+                        <p class="slide-cursive">Special</p>
+                        <h1 class="slide-title">DELICIOUS TASTE</h1>
+                        <p class="slide-desc">A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+                        <div class="slide-btns">
+                            <a href="menu.html" class="btn btn-primary">Order Now</a>
+                            <a href="menu.html" class="btn btn-outline">View Menu</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="slider-dots">
+            <button class="dot" data-index="0"></button>
+            <button class="dot active" data-index="1"></button>
+            <button class="dot" data-index="2"></button>
+        </div>
+        <!-- Info Bar -->
+        <div class="hero-info-bar">
+            <div class="info-item">
+                <i class="fas fa-phone"></i>
+                <div>
+                    <strong>000 (123) 456 7890</strong>
+                    <p>A small river named Duden flows</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                    <strong>198 West 21th Street</strong>
+                    <p>Suite 721 New York NY 10016</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-clock"></i>
+                <div>
+                    <strong>Open Monday-Friday</strong>
+                    <p>8:00am – 9:00pm</p>
+                </div>
+            </div>
+            <div class="info-social">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- WELCOME / ABOUT -->
+    <section class="about" id="about">
+        <div class="about-image">
+            <img src="assets/images/cafe-bg.jpg" alt="Restaurant Interior">
+        </div>
+        <div class="about-content">
+            <h2 class="section-title-small">WELCOME TO <span class="highlight-icon"><img src="assets/images/icons/pizza.png" alt="" class="inline-icon">PIZZA</span> A RESTAURANT</h2>
+            <p>On her way she met a copy. The copy warned the Little Blind Text, that where it came from it would have been rewritten a thousand times and everything that was left from its origin would be the word "and" and the Little Blind Text should turn around and return to its own, safe country. But nothing the copy said could convince her and so it didn't take long until a few insidious Copy Writers ambushed her, made her drunk with Longe and Parole and dragged her into their agency, where they abused her for their.</p>
+        </div>
+    </section>
+
+    <!-- OUR SERVICES -->
+    <section class="services" id="services">
+        <div class="services-bg">
+            <div class="container">
+                <h2 class="section-heading">OUR SERVICES</h2>
+                <p class="section-subtext">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon-box">
+                            <img src="assets/images/icons/healthy-food.png" alt="Healthy Foods">
+                        </div>
+                        <h3>HEALTHY FOODS</h3>
+                        <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon-box">
+                            <img src="assets/images/icons/fastest-delivery.png" alt="Fastest Delivery">
+                        </div>
+                        <h3>FASTEST DELIVERY</h3>
+                        <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon-box">
+                            <img src="assets/images/icons/original-recipes.png" alt="Original Recipes">
+                        </div>
+                        <h3>ORIGINAL RECIPES</h3>
+                        <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOT PIZZA MEALS -->
+    <section class="hot-meals">
+        <div class="container">
+            <h2 class="section-heading white">HOT PIZZA MEALS</h2>
+            <p class="section-subtext white-sub">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+            <div class="meals-grid">
+                <div class="meal-card">
+                    <img src="assets/images/italian.jpg" alt="Italian Pizza">
+                    <div class="meal-info">
+                        <h3>Italian Pizza</h3>
+                        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia</p>
+                        <div class="meal-footer">
+                            <span class="meal-price">$2.90</span>
+                            <a href="menu.html" class="btn-order">Order</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="meal-card">
+                    <img src="assets/images/greek.jpg" alt="Greek Pizza">
+                    <div class="meal-info">
+                        <h3>Greek Pizza</h3>
+                        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia</p>
+                        <div class="meal-footer">
+                            <span class="meal-price">$2.90</span>
+                            <a href="menu.html" class="btn-order">Order</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="meal-card">
+                    <img src="assets/images/caucasian.jpg" alt="Caucasian Pizza">
+                    <div class="meal-info">
+                        <h3>Caucasian Pizza</h3>
+                        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia</p>
+                        <div class="meal-footer">
+                            <span class="meal-price">$2.90</span>
+                            <a href="menu.html" class="btn-order">Order</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="meal-card">
+                    <img src="assets/images/american.jpg" alt="American Pizza">
+                    <div class="meal-info">
+                        <h3>American Pizza</h3>
+                        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia</p>
+                        <div class="meal-footer">
+                            <span class="meal-price">$2.90</span>
+                            <a href="menu.html" class="btn-order">Order</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="meal-card">
+                    <img src="assets/images/tomatoe-pie.jpg" alt="Tomatoe Pie">
+                    <div class="meal-info">
+                        <h3>Tomatoe Pie</h3>
+                        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia</p>
+                        <div class="meal-footer">
+                            <span class="meal-price">$2.90</span>
+                            <a href="menu.html" class="btn-order">Order</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="meal-card">
+                    <img src="assets/images/margherita.jpg" alt="Margherita">
+                    <div class="meal-info">
+                        <h3>Margherita</h3>
+                        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia</p>
+                        <div class="meal-footer">
+                            <span class="meal-price">$2.90</span>
+                            <a href="menu.html" class="btn-order">Order</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Menu Pricing -->
+            <h2 class="section-heading white pricing-heading">OUR MENU PRICING</h2>
+            <div class="pricing-divider">
+                <span>&#9670;</span><span>&#9670;</span><span>&#9670;</span>
+            </div>
+            <p class="section-subtext white-sub">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+            <div class="pricing-grid">
+                <div class="pricing-col">
+                    <div class="pricing-item">
+                        <img src="assets/images/italian.jpg" alt="Italian Pizza">
+                        <div class="pricing-item-info">
+                            <h4>Italian Pizza</h4>
+                            <p>A small river named Duden flows by their place and supplies</p>
+                        </div>
+                        <span class="pricing-price">$20.00</span>
+                    </div>
+                    <div class="pricing-item">
+                        <img src="assets/images/ham-pineapple.jpg" alt="Hawaiian Pizza">
+                        <div class="pricing-item-info">
+                            <h4>Hawaiian Pizza</h4>
+                            <p>A small river named Duden flows by their place and supplies</p>
+                        </div>
+                        <span class="pricing-price">$29.00</span>
+                    </div>
+                    <div class="pricing-item">
+                        <img src="assets/images/greek.jpg" alt="Greek Pizza">
+                        <div class="pricing-item-info">
+                            <h4>Greek Pizza</h4>
+                            <p>A small river named Duden flows by their place and supplies</p>
+                        </div>
+                        <span class="pricing-price">$20.00</span>
+                    </div>
+                    <div class="pricing-item">
+                        <img src="assets/images/bacon-crispy-thins.jpg" alt="Bacon Crispy Thins">
+                        <div class="pricing-item-info">
+                            <h4>Bacon Crispy Thins</h4>
+                            <p>A small river named Duden flows by their place and supplies</p>
+                        </div>
+                        <span class="pricing-price">$20.00</span>
+                    </div>
+                </div>
+                <div class="pricing-col">
+                    <div class="pricing-item">
+                        <img src="assets/images/caucasian.jpg" alt="Hawaiian Special">
+                        <div class="pricing-item-info">
+                            <h4>Hawaiian Special</h4>
+                            <p>A small river named Duden flows by their place and supplies</p>
+                        </div>
+                        <span class="pricing-price">$49.91</span>
+                    </div>
+                    <div class="pricing-item">
+                        <img src="assets/images/ultimate-overload.jpg" alt="Ultimate Overload">
+                        <div class="pricing-item-info">
+                            <h4>Ultimate Overload</h4>
+                            <p>A small river named Duden flows by their place and supplies</p>
+                        </div>
+                        <span class="pricing-price">$20.00</span>
+                    </div>
+                    <div class="pricing-item">
+                        <img src="assets/images/bacon-pizza.jpg" alt="Bacon Pizza">
+                        <div class="pricing-item-info">
+                            <h4>Bacon Pizza</h4>
+                            <p>A small river named Duden flows by their place and supplies</p>
+                        </div>
+                        <span class="pricing-price">$20.00</span>
+                    </div>
+                    <div class="pricing-item">
+                        <img src="assets/images/ham-pineapple.jpg" alt="Ham & Pineapple">
+                        <div class="pricing-item-info">
+                            <h4>Ham &amp; Pineapple</h4>
+                            <p>A small river named Duden flows by their place and supplies</p>
+                        </div>
+                        <span class="pricing-price">$20.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY / PHOTO GRID -->
+    <section class="gallery">
+        <div class="gallery-grid">
+            <img src="assets/images/cafe-1.jpg" alt="Cafe">
+            <img src="assets/images/cafe-2.jpg" alt="Cafe">
+            <img src="assets/images/cafe-3.jpg" alt="Cafe">
+            <img src="assets/images/cafe-4.jpg" alt="Cafe">
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+        <div class="stats-grid container">
+            <div class="stat-item">
+                <div class="stat-icon">
+                    <img src="assets/images/icons/pizza-branches.png" alt="Pizza Branches">
+                </div>
+                <span class="stat-number">40</span>
+                <p>Pizza Branches</p>
+            </div>
+            <div class="stat-item">
+                <div class="stat-icon">
+                    <img src="assets/images/icons/awards.png" alt="Awards">
+                </div>
+                <span class="stat-number">34</span>
+                <p>Number of Awards</p>
+            </div>
+            <div class="stat-item">
+                <div class="stat-icon">
+                    <img src="assets/images/icons/happy-customer.png" alt="Happy Customers">
+                </div>
+                <span class="stat-number">4,285</span>
+                <p>Happy Customer</p>
+            </div>
+            <div class="stat-item">
+                <div class="stat-icon">
+                    <img src="assets/images/icons/staff.png" alt="Staff">
+                </div>
+                <span class="stat-number">365</span>
+                <p>Staff</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED MENU TABS -->
+    <section class="featured-menu">
+        <div class="featured-inner">
+            <div class="featured-image">
+                <img src="assets/images/cafe-bg.jpg" alt="Restaurant">
+            </div>
+            <div class="featured-content">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="pizza">Pizza</button>
+                    <button class="tab-btn" data-tab="drinks">Drinks</button>
+                    <button class="tab-btn" data-tab="burgers">Burgers</button>
+                    <button class="tab-btn" data-tab="pasta">Pasta</button>
+                </div>
+                <div class="tab-content active" id="tab-pizza">
+                    <div class="tab-items">
+                        <div class="tab-item">
+                            <img src="assets/images/italian.jpg" alt="Italian Pizza">
+                            <h4>Italian Pizza</h4>
+                            <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
+                            <span class="item-price">$2.90</span>
+                            <button class="btn-cart">Add to cart</button>
+                        </div>
+                        <div class="tab-item">
+                            <img src="assets/images/greek.jpg" alt="Greek Pizza">
+                            <h4>Italian Pizza</h4>
+                            <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
+                            <span class="item-price">$2.90</span>
+                            <button class="btn-cart">Add to cart</button>
+                        </div>
+                        <div class="tab-item">
+                            <img src="assets/images/caucasian.jpg" alt="Caucasian Pizza">
+                            <h4>Italian Pizza</h4>
+                            <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
+                            <span class="item-price">$2.90</span>
+                            <button class="btn-cart">Add to cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-content" id="tab-drinks">
+                    <div class="tab-items">
+                        <div class="tab-item">
+                            <img src="assets/images/blog-1.jpg" alt="Drink">
+                            <h4>Classic Cola</h4>
+                            <p>Far far away, behind the word mountains, far from the countries.</p>
+                            <span class="item-price">$1.50</span>
+                            <button class="btn-cart">Add to cart</button>
+                        </div>
+                        <div class="tab-item">
+                            <img src="assets/images/blog-2.jpg" alt="Drink">
+                            <h4>Lemonade</h4>
+                            <p>Far far away, behind the word mountains, far from the countries.</p>
+                            <span class="item-price">$2.00</span>
+                            <button class="btn-cart">Add to cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-content" id="tab-burgers">
+                    <div class="tab-items">
+                        <div class="tab-item">
+                            <img src="assets/images/american.jpg" alt="Burger">
+                            <h4>Classic Burger</h4>
+                            <p>Far far away, behind the word mountains, far from the countries.</p>
+                            <span class="item-price">$3.90</span>
+                            <button class="btn-cart">Add to cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-content" id="tab-pasta">
+                    <div class="tab-items">
+                        <div class="tab-item">
+                            <img src="assets/images/blog-3.jpg" alt="Pasta">
+                            <h4>Spaghetti</h4>
+                            <p>Far far away, behind the word mountains, far from the countries.</p>
+                            <span class="item-price">$4.50</span>
+                            <button class="btn-cart">Add to cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RECENT FROM BLOG -->
+    <section class="blog-section">
+        <div class="container">
+            <h2 class="section-heading white">RECENT FROM BLOG</h2>
+            <p class="section-subtext white-sub">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <img src="assets/images/blog-1.jpg" alt="Blog Post">
+                    <div class="blog-meta">
+                        <span>Sept 10, 2018</span>
+                        <span>Admin</span>
+                        <span><i class="fas fa-comment"></i> 3</span>
+                    </div>
+                    <h3>The Delicious Pizza</h3>
+                    <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+                </article>
+                <article class="blog-card">
+                    <img src="assets/images/blog-2.jpg" alt="Blog Post">
+                    <div class="blog-meta">
+                        <span>Sept 10, 2018</span>
+                        <span>Admin</span>
+                        <span><i class="fas fa-comment"></i> 3</span>
+                    </div>
+                    <h3>The Delicious Pizza</h3>
+                    <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+                </article>
+                <article class="blog-card">
+                    <img src="assets/images/blog-3.jpg" alt="Blog Post">
+                    <div class="blog-meta">
+                        <span>Sept 10, 2018</span>
+                        <span>Admin</span>
+                        <span><i class="fas fa-comment"></i> 3</span>
+                    </div>
+                    <h3>The Delicious Pizza</h3>
+                    <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section" id="contact">
+        <div class="contact-map">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.0!2d-74.006!3d40.712!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQyJzQzLjIiTiA3NMKwMDAnMjEuNiJX!5e0!3m2!1sen!2sus!4v1609459200000!5m2!1sen!2sus"
+                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade" title="Map">
+            </iframe>
+        </div>
+        <div class="contact-form-box">
+            <h2>Contact Us</h2>
+            <div class="contact-form">
+                <input type="text" placeholder="First Name" class="form-input">
+                <input type="text" placeholder="Last Name" class="form-input">
+                <textarea placeholder="Message" class="form-input form-textarea"></textarea>
+                <button class="btn btn-primary">Send</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-grid container">
+            <div class="footer-col">
+                <h4>ABOUT US</h4>
+                <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>RECENT BLOG</h4>
+                <div class="footer-blog-item">
+                    <img src="assets/images/blog-4.jpg" alt="Blog">
+                    <div>
+                        <p>Even the all-powerful Pointing has no control about</p>
+                        <small><i class="fas fa-calendar"></i> Sept 15, 2018 &nbsp; <i class="fas fa-user"></i> Admin &nbsp; <i class="fas fa-comment"></i> 19</small>
+                    </div>
+                </div>
+                <div class="footer-blog-item">
+                    <img src="assets/images/blog-5.jpg" alt="Blog">
+                    <div>
+                        <p>Even the all-powerful Pointing has no control about</p>
+                        <small><i class="fas fa-calendar"></i> Sept 15, 2018 &nbsp; <i class="fas fa-user"></i> Admin &nbsp; <i class="fas fa-comment"></i> 19</small>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>SERVICES</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Cooked</a></li>
+                    <li><a href="#">Deliver</a></li>
+                    <li><a href="#">Quality Foods</a></li>
+                    <li><a href="#">Mixed</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>HAVE A QUESTIONS?</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-map-marker-alt"></i> 203 Fake St. Mountain View, San Francisco, California, USA</li>
+                    <li><i class="fas fa-phone"></i> +2 392 3929 210</li>
+                    <li><i class="fas fa-envelope"></i> info@yourdomain.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright &copy;2026 All rights reserved |</p>
+        </div>
     </footer>
 
     <script src="assets/js/script.js"></script>
 </body>
-
 </html>
