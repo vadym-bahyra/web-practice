@@ -3,6 +3,19 @@
 @import url('https://fonts.googleapis.com/css2?family=Nothing+You+Could+Do&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
 
+:root {
+  --main-color: #FAC564;
+  --black-color: #000;
+  --white-color: #FFF;
+  --light-color: #E8EAED;
+  --dark-color: #101315;
+  --text-color: #808080;
+  --light-brown-color: #5C3D03;
+  --main-font: "Poppins", sans-serif;
+  --cursive-font: "Nothing You Could Do", cursive;
+  --second-font: "Josefin Sans", sans-serif;
+}
+
 /* ==================== RESET & BASE ==================== */
 *, *::before, *::after {
     margin: 0;
