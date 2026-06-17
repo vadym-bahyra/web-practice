@@ -49,17 +49,31 @@ tabBtns.forEach(btn => {
     });
 });
 
-// ==================== MOBILE NAV ====================
+// ==================== MOBILE NAV & SMOOTH SCROLL ====================
 const toggle = document.querySelector('.menu-toggle');
 const navList = document.querySelector('.nav-list');
+const navLinks = document.querySelectorAll('.nav-link');
+
 if (toggle && navList) {
     toggle.addEventListener('click', () => {
         navList.classList.toggle('open');
     });
 }
 
-// ==================== SCROLL HEADER ====================
+// Close mobile menu on link click
+navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+        if(navList.classList.contains('open')) {
+            navList.classList.remove('open');
+        }
+    });
+});
+
+// ==================== SCROLL HEADER & SCROLL SPY ====================
+const sections = document.querySelectorAll("section[id]");
+
 window.addEventListener('scroll', () => {
+    // Header background toggle
     const header = document.querySelector('.header');
     if (header) {
         if (window.scrollY > 50) {
@@ -71,6 +85,24 @@ window.addEventListener('scroll', () => {
             header.style.backgroundColor = 'rgba(16,19,21,0.85)';
         }
     }
+
+    // Scroll spy for active menu item
+    let current = "";
+    sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        const sectionHeight = section.clientHeight;
+        // Adjust the offset threshold to highlight earlier
+        if (pageYOffset >= sectionTop - 100) {
+            current = section.getAttribute("id");
+        }
+    });
+
+    navLinks.forEach(link => {
+        link.classList.remove("active");
+        if (link.getAttribute("href") === `#${current}`) {
+            link.classList.add("active");
+        }
+    });
 });
 
 // ==================== SMOOTH STAT COUNTER ====================
